@@ -627,6 +627,23 @@ Maximum probability difference: 0.0
 
 Single predictions support live customer care.
 Batch predictions support nightly proactive checks.
+## Final API Performance Assessment
+
+All nine API validation tests passed successfully.
+
+The average single-order prediction time was
+40.96 milliseconds, making single prediction
+suitable for live customer support requests.
+
+Batch prediction processed 4000 orders in
+218.01 milliseconds in the test environment,
+making it suitable for scheduled risk screening.
+
+The maximum probability difference between
+single and batch predictions was 0.0.
+
+API performance may vary depending on hardware,
+concurrent requests and deployment conditions.
 Batch processing reduces repeated computation.
 Both modes use the same trained model.
 Human review is required for consequential refund decisions.
