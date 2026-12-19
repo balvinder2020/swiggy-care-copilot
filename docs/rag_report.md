@@ -110,3 +110,17 @@ The threshold was selected from the observed in-scope and out-of-scope similarit
 - A similarity threshold helps reject irrelevant questions.
 - Trained classification models are better suited to predicting ticket categories from examples.
 - The deterministic mock LLM uses retrieved context and requires no paid API.
+## Retrieval Confidence and Limitations
+
+- Lowest in-scope similarity score: 0.276282
+- Highest out-of-scope similarity score: 0.138074
+- Selected similarity threshold: 0.207178
+- Correct policy answers: 10 out of 12
+- Correct out-of-scope refusals: 3 out of 3
+
+The threshold was selected using the midpoint between
+the lowest in-scope and highest out-of-scope scores.
+
+A similarity score above the threshold does not
+guarantee that the retrieved policy is correct.
+Independent validation and human review are recommended.
