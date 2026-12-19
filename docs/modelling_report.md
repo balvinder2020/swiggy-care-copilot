@@ -135,3 +135,17 @@ Delivery delay and delay ratio are important signals, which makes business sense
 A 10 percentage-point gap is used as an illustrative tolerance, not proof of fairness.
 Small positive sample sizes make group estimates uncertain.
 Mitigation: collect more representative data and evaluate reweighting on a new validation set.
+## Customer Segment Business Interpretation
+
+| Segment | Customers | Business Profile |
+|---|---:|---|
+| 0 | 366 | New and low-frequency customers |
+| 1 | 412 | Loyal and frequent customers |
+| 2 | 270 | Established, moderate-frequency customers |
+
+K=3 was selected because it achieved the highest
+silhouette score of 0.700049 among the tested values.
+
+Segment 2 has the highest observed refund rate
+of 12.78%, making it a useful group for further
+service-quality investigation.
