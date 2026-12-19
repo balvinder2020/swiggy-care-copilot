@@ -1,0 +1,13 @@
+Question,Correct Policy,Section Semantic Top 1,Fixed-size Semantic Top 1,Keyword Top 1,Fixed Top-1 Policies,Semantic Score
+"My food reached after an hour, do I get anything for the wait?",P01,P04,F05,P04,"P03, P04",0.445998555854914
+How long until the money is back in my bank account after cancelling?,P02,P02,F03,P05,P02,0.5339589664972624
+They forgot to include my raita,P03,P03,F04,P01,"P02, P03",0.30798789641016666
+The biryani was stone cold and soggy when it arrived,P04,P04,F05,P04,"P03, P04",0.2762819114715926
+Amount debited from my UPI but the order did not go through,P05,P05,F06,P02,"P04, P05",0.519016349754865
+Can I pay by cash for a 3000 rupee order?,P06,P06,F08,P01,"P06, P07",0.5506563895346025
+"I changed my mind right after placing the order, any charge?",P07,P07,F09,P07,P07,0.40878843045584023
+Can I use two coupons together?,P08,P08,F10,P01,"P07, P08",0.4246495208258262
+I got a new SIM and need to update my registered number,P09,P09,F11,P09,"P08, P09",0.4905378981933301
+The app freezes whenever I open the cart,P10,P10,F13,P10,"P10, P11",0.530621046016749
+Do Gold members pay delivery fee on small orders?,P11,P11,F08,P11,"P06, P07",0.6622872292671135
+"Nobody solved my issue for three days, who do I talk to?",P12,P03,F15,P02,P12,0.3322365623792135
