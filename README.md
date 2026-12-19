@@ -309,3 +309,8 @@ support workflow with local API serving.
 
 The prototype is intended for educational evaluation
 and requires further validation before production use.
+
+## Project Scope
+
+The project is intended for educational demonstration
+using synthetic data and local execution only.
