@@ -525,3 +525,17 @@ Empty message passed: True
 - A policy agent could retrieve and cite handbook sections.
 - A coordinator could pass order IDs, categories and verified tool results between agents.
 - Human agents should review uncertain and high-risk decisions.
+## Agent Reliability and Safety
+
+The agent successfully passed all eight evaluation
+scenarios and all four memory checks.
+
+The conversation test demonstrated retention of
+customer facts, order IDs and semantic recall
+after older messages were removed from the buffer.
+
+Invalid order IDs, unknown orders and empty
+messages were handled without crashing.
+
+Financial recommendations require human review
+before any actual compensation or refund is issued.
