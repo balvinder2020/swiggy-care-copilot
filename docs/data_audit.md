@@ -68,3 +68,10 @@ Python: 3.13.18
 Pandas: 2.2.3
 
 NumPy: 2.4.6
+
+## Data Reproducibility Notes
+
+- Raw datasets are generated using src/generate_data.py.
+- Raw data is preserved without manual changes.
+- All cleaning and transformations are written to data/processed.
+- The reusable preparation pipeline is available in src/prepare.py.
